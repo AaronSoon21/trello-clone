@@ -1,0 +1,140 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* INPUT */
+.task-input {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.task-input button {
+  padding: 10px 15px;
+  border: none;
+  background: #0079bf;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-input button:hover {
+  background: #026aa7;
+}
+
+/* BOARD */
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* COLUMN */
+.column {
+  background: #ebecf0;
+  padding: 10px;
+  border-radius: 10px;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.column h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* TASK LIST */
+.task-list {
+  min-height: 300px;
+  padding: 5px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+/* DRAG HIGHLIGHT */
+.drag-over {
+  background: #d0d4d8;
+}
+
+/* TASK CARD */
+.task {
+  background: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* polish */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+/* hover effect */
+.task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* dragging cursor */
+.task {
+  cursor: grab;
+}
+
+.task:active {
+  cursor: grabbing;
+}
+
+/* BUTTONS */
+.task div {
+  display: flex;
+  gap: 5px;
+}
+
+.task button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.task button:hover {
+  background: #eee;
+}
+
+.task button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 5px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+details {
+  margin-top: 20px;
+}
