@@ -9,7 +9,7 @@ Fully functional CRUD app with **drag & drop** between columns, **task editing**
 
 ## 🌐 Live Demo
 
-Check it out here: https://github.com/AaronSoon21/trello-clone.git
+Check it out here: https://aaronsoon21.github.io/trello-clone/
 
 ---
 
